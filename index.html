@@ -11,7 +11,8 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background: linear-gradient(135deg, #f4f0ff 0%, #e0d4f7 100%);
             display: flex; justify-content: center; align-items: center;
-            height: 100vh; padding: 10px; color: #2d3436; font-size: 18px;
+            height: 100vh; padding: 10px; color: #2d3436; 
+            font-size: 18px; /* Базовый размер шрифта */
         }
 
         #chat-container {
@@ -30,7 +31,7 @@
             text-align: center;
         }
         header h1 {
-            font-size: 14px; color: #6c5ce7;
+            font-size: 16px; color: #6c5ce7; /* Чуть увеличил заголовок */
             text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;
         }
 
@@ -50,7 +51,8 @@
 
         .msg {
             padding: 14px 18px; border-radius: 20px;
-            font-size: 15px; line-height: 1.4; opacity: 0;
+            font-size: 18px; /* УВЕЛИЧЕНО: сообщения чата */
+            line-height: 1.5; opacity: 0;
             transform: translateY(10px); animation: fadeIn 0.3s forwards;
         }
 
@@ -65,17 +67,24 @@
             margin-top: 10px; border: 1px solid #6c5ce7;
             box-shadow: 0 5px 15px rgba(108, 92, 231, 0.1);
         }
-        .check-header { font-weight: bold; color: #6c5ce7; margin-bottom: 20px; border-bottom: 1px solid #f0edff; padding-bottom: 8px; }
+        .check-header { font-weight: normal; color: #6c5ce7; margin-bottom: 20px; border-bottom: 1px solid #f0edff; padding-bottom: 8px; font-size: 18px; }
         
         .check-item { 
-            font-size: 14px; 
-            margin-bottom: 30px; /* Еще чуть больше отступа между вопросами */
+            font-size: 17px; /* УВЕЛИЧЕНО: текст в карточке */
+            margin-bottom: 30px; 
             color: #636e72; 
         }
-        .check-item b { color: #2d3436; display: block; margin-bottom: 8px; line-height: 1.3; font-size: 14px; font-weight: normal;}
+        .check-item b { 
+            color: #2d3436; 
+            display: block; 
+            margin-bottom: 8px; 
+            line-height: 1.3; 
+            font-size: 18px; /* УВЕЛИЧЕНО: сам вопрос */
+            font-weight: normal; /* УБРАНА ЖИРНОСТЬ */
+        }
         
-        .ans-label { color: #000000; font-weight: 500; } /* ЧЕРНЫЙ для заголовка */
-        .ans-value { color: #00b894; font-weight: 500; } /* ЗЕЛЕНЫЙ для самого ответа */
+        .ans-label { color: #000000; font-weight: normal; } /* УБРАНА ЖИРНОСТЬ */
+        .ans-value { color: #00b894; font-weight: normal; } /* УБРАНА ЖИРНОСТЬ */
         
         .ans-block { 
             display: block; 
@@ -84,11 +93,15 @@
             border-left: 3px solid #6c5ce7;
         }
 
-        .typing { color: #a29bfe; font-size: 13px; padding: 10px 25px; display: none; }
+        .typing { color: #a29bfe; font-size: 14px; padding: 10px 25px; display: none; }
 
         #chat-form { border-top: 1px solid rgba(108, 92, 231, 0.1); padding: 15px 25px; background: white; }
         #input-area { display: flex; gap: 12px; }
-        input[type="text"] { flex: 1; border: 2px solid #f0f0f0; border-radius: 25px; padding: 12px 20px; outline: none; font-size: 15px; }
+        input[type="text"] { 
+            flex: 1; border: 2px solid #f0f0f0; border-radius: 25px; 
+            padding: 12px 20px; outline: none; 
+            font-size: 18px; /* УВЕЛИЧЕНО: шрифт при вводе */
+        }
         button { background: #6c5ce7; border: none; border-radius: 50%; width: 48px; height: 48px; cursor: pointer; display: flex; justify-content: center; align-items: center; }
         button svg { width: 22px; height: 22px; fill: white; }
     </style>
